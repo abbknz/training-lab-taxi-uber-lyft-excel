@@ -19,7 +19,9 @@ The check boxes need Excel for Microsoft 365.
 
 ## Videos
 
-The videos of the course come out one after the other. The link to the playlist will be here.
+The course has 11 free videos on YouTube. One new video comes out every day until January 1, 2027.
+
+[Watch the course (YouTube playlist)](https://www.youtube.com/playlist?list=PLLrw4bCp-COU)
 
 ## What you can practise
 
